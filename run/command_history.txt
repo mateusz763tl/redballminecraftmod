@@ -1,0 +1,27 @@
+/effect clear
+/gamemode survival
+/effect clear
+/give @s redballs_energy_drink:redball
+/effect clear
+/give @s redballs_energy_drink:redball
+/give @s redballs_energy_drink:redball 64
+/effect clear
+/clear
+/give @s minecraft:brewing_stand
+/give @s minecraft:blaze_powder
+/give @s minecraft:glass_bottle
+/give @s minecraft:glass_bottle 2
+/give @s minecraft:sugar
+/give @s minecraft:water_bucket
+/give @s redballs_energy_drink:redball
+/give @s redballs_energy_drink:redball 3
+/gamemode creative
+/gamemode survival
+/lear
+/clear
+/give @s minecraft:glass_bottle
+/give @s sugar
+/give @s minecraft:water_bucket
+/gamemode creative
+/kill @e[type=item]
+/gamemode survival

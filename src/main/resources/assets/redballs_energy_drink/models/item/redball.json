@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "redballs_energy_drink:item/8fee4da94fcbaa2604dbd8d3faa0_1"
+  }
+}

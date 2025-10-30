@@ -1,0 +1,80 @@
+{
+  "mod_elements": [
+    {
+      "name": "RedballPlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redball_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/wolfstudios/redballsenergydrink/procedures/RedballPlayerFinishesUsingItemProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Redball",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "redball",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/redballs_energy_drink/items/redball.json",
+          "src/main/resources/assets/redballs_energy_drink/models/item/redball.json",
+          "src/main/java/net/wolfstudios/redballsenergydrink/item/RedballItem.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.redballs_energy_drink.redball": "Redball"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/wolfstudios/redballsenergydrink/RedballsEnergyDrinkMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/wolfstudios/redballsenergydrink/init/RedballsEnergyDrinkModTabs.java",
+      "src/main/java/net/wolfstudios/redballsenergydrink/init/RedballsEnergyDrinkModItems.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "redballs_energy_drink",
+    "modName": "redballs energy drink",
+    "version": "1.0.0",
+    "description": "Adds a energy drink called red balls",
+    "author": "Wolf5930",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "modPicture": "icon",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.8",
+    "credits": "made using mcreator",
+    "modElementsPackage": "net.wolfstudios.redballsenergydrink"
+  },
+  "mcreatorVersion": 202500342611
+}
